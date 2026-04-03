@@ -15,6 +15,10 @@ export function haversineKm(a: Coords, b: Coords): number {
   return R * 2 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h));
 }
 
+/**
+ * Returns the top-N nearest results of the given entity type, sorted by haversine distance.
+ * Callers must not pass entity === "unknown"; doing so returns [].
+ */
 export function search(
   entity: Intent["entity"],
   fuelFilters: string[],

@@ -1,8 +1,8 @@
 import { describe, it, expect } from "bun:test";
 import { haversineKm, search } from "../../src/data/search";
-import type { DataStore } from "../../src/types";
+import type { Coords, DataStore } from "../../src/types";
 
-const BOGOTA: { lat: number; lon: number } = { lat: 4.711, lon: -74.0721 };
+const BOGOTA: Coords = { lat: 4.711, lon: -74.0721 };
 
 const mockStore: DataStore = {
   estaciones: [
@@ -97,6 +97,13 @@ describe("search", () => {
 
   it("filters by multiple services (AND logic)", () => {
     const results = search("estacion", [], ["lavado", "lubricantes"], BOGOTA, mockStore);
+    expect(results.length).toBe(1);
+    expect(results[0].nombre).toBe("EDS Cercana");
+  });
+
+  it("filters by combined fuel AND service (AND logic across both)", () => {
+    // Only EDS Cercana has extra AND lubricantes
+    const results = search("estacion", ["extra"], ["lubricantes"], BOGOTA, mockStore);
     expect(results.length).toBe(1);
     expect(results[0].nombre).toBe("EDS Cercana");
   });
