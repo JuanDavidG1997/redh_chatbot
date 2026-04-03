@@ -12,17 +12,22 @@ export async function geocodeAddress(address: string): Promise<Coords | null> {
   });
   const url = `${NOMINATIM_URL}?${params}`;
 
-  const res = await fetch(url, {
-    headers: { "User-Agent": USER_AGENT },
-  });
+  try {
+    const res = await fetch(url, {
+      headers: { "User-Agent": USER_AGENT },
+    });
 
-  if (!res.ok) return null;
+    if (!res.ok) return null;
 
-  const data = (await res.json()) as { lat: string; lon: string }[];
-  if (!data.length) return null;
+    const data = (await res.json()) as { lat: string; lon: string }[];
+    if (!data.length) return null;
 
-  return {
-    lat: parseFloat(data[0].lat),
-    lon: parseFloat(data[0].lon),
-  };
+    const lat = parseFloat(data[0].lat);
+    const lon = parseFloat(data[0].lon);
+    if (isNaN(lat) || isNaN(lon)) return null;
+
+    return { lat, lon };
+  } catch {
+    return null;
+  }
 }

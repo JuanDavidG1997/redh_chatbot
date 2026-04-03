@@ -4,6 +4,14 @@ const SESSION_TTL_MS = 30 * 60 * 1000; // 30 minutes
 
 const store = new Map<string, Session>();
 
+// Periodically evict expired sessions so the Map doesn't grow unbounded in production
+setInterval(() => {
+  const now = Date.now();
+  for (const [key, session] of store) {
+    if (now - session.lastActivity >= SESSION_TTL_MS) store.delete(key);
+  }
+}, SESSION_TTL_MS);
+
 export function getSession(phone: string): Session {
   const existing = store.get(phone);
   if (existing && Date.now() - existing.lastActivity < SESSION_TTL_MS) {

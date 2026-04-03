@@ -1,11 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk";
 import type { Intent } from "../types";
 
-export function createClaudeProvider(apiKey: string, clientOverride?: Anthropic) {
-  const client = clientOverride ?? new Anthropic({ apiKey });
-  return { client };
-}
-
 export async function extractIntent(
   message: string,
   systemPrompt: string,
@@ -15,7 +10,7 @@ export async function extractIntent(
 ): Promise<Intent> {
   const response = await client.messages.create({
     model,
-    max_tokens: 256,
+    max_tokens: 512,
     temperature,
     system: systemPrompt,
     messages: [{ role: "user", content: message }],
@@ -31,6 +26,7 @@ export async function extractIntent(
       fuelFilters: parsed.fuelFilters ?? [],
       serviceFilters: parsed.serviceFilters ?? [],
       needsLocation: parsed.needsLocation ?? true,
+      // Claude returns null for absent fields; convert to undefined to match Intent interface
       providedAddress: parsed.providedAddress ?? undefined,
       clarify: parsed.clarify ?? undefined,
     };
