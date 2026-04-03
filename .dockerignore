@@ -1,0 +1,11 @@
+node_modules/
+.git/
+.env
+dist/
+docs/
+test/
+*.md
+.gitignore
+.dockerignore
+scrape_stations.py
+estaciones_de_servicio.csv
