@@ -34,6 +34,11 @@ export function setLastResults(phone: string, results: SearchResult[]): void {
   s.lastResults = results;
 }
 
+export function setAwaitingLocation(phone: string, value: boolean): void {
+  const s = getSession(phone);
+  s.awaitingLocation = value;
+}
+
 /** For testing only — clears all sessions. */
 export function clearSessions(): void {
   store.clear();

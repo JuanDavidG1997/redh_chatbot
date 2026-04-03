@@ -2,7 +2,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { extractIntent } from "./providers/claude";
 import { search } from "./data/search";
 import { geocodeAddress } from "./geocoding";
-import { getSession, setCoords, setLastResults } from "./session";
+import { getSession, setCoords, setLastResults, setAwaitingLocation } from "./session";
 import { sendText, sendLocation } from "./whatsapp";
 import type { DataStore, SearchResult } from "./types";
 
@@ -17,8 +17,14 @@ function formatResults(results: SearchResult[], entity: string): string {
     tienda: "Tumarket",
     hotel: "hotel",
   };
+  const pluralLabels: Record<string, string> = {
+    estacion: "estaciones",
+    lubriquemos: "Lubriquemos",
+    tienda: "Tumarket",
+    hotel: "hoteles",
+  };
   const label = labels[entity] ?? "resultado";
-  const plural = results.length === 1 ? label : label + "s";
+  const plural = results.length === 1 ? label : (pluralLabels[entity] ?? label + "s");
 
   let reply = `Encontré ${results.length} ${plural} cerca de ti:\n\n`;
 
@@ -79,7 +85,7 @@ export async function handleMessage(
 
   // Handle result selection (1, 2, 3)
   if (["1", "2", "3"].includes(body) && session.lastResults?.length) {
-    const idx = parseInt(body) - 1;
+    const idx = parseInt(body, 10) - 1;
     const result = session.lastResults[idx];
     if (result) {
       await sendLocation(
@@ -127,13 +133,13 @@ export async function handleMessage(
   }
 
   if (intent.needsLocation && !currentSession.coords) {
-    currentSession.awaitingLocation = true;
+    setAwaitingLocation(from, true);
     await send("Para buscar cerca de ti necesito tu ubicación. 📍\n\nPuedes:\n• Compartir tu ubicación desde WhatsApp (clip 📎 → Ubicación)\n• O escribir tu dirección (ej: _Calle 80 # 40-20, Bogotá_)");
     return;
   }
 
   if (!currentSession.coords) {
-    currentSession.awaitingLocation = true;
+    setAwaitingLocation(from, true);
     await send("¿Desde dónde quieres buscar? Comparte tu ubicación o escribe tu dirección.");
     return;
   }
