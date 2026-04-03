@@ -32,24 +32,32 @@ export function parseInbound(body: any): InboundMessage | null {
   }
 }
 
+async function postToMeta(phoneNumberId: string, token: string, payload: unknown): Promise<void> {
+  const res = await fetch(`${GRAPH_API_BASE}/${phoneNumberId}/messages`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(payload),
+  });
+  if (!res.ok) {
+    const body = await res.text().catch(() => "");
+    console.error(`Meta API error ${res.status}: ${body}`);
+  }
+}
+
 export async function sendText(
   to: string,
   text: string,
   phoneNumberId: string,
   token: string
 ): Promise<void> {
-  await fetch(`${GRAPH_API_BASE}/${phoneNumberId}/messages`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      messaging_product: "whatsapp",
-      to,
-      type: "text",
-      text: { body: text },
-    }),
+  await postToMeta(phoneNumberId, token, {
+    messaging_product: "whatsapp",
+    to,
+    type: "text",
+    text: { body: text },
   });
 }
 
@@ -61,22 +69,15 @@ export async function sendLocation(
   phoneNumberId: string,
   token: string
 ): Promise<void> {
-  await fetch(`${GRAPH_API_BASE}/${phoneNumberId}/messages`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
+  await postToMeta(phoneNumberId, token, {
+    messaging_product: "whatsapp",
+    to,
+    type: "location",
+    location: {
+      latitude: coords.lat,
+      longitude: coords.lon,
+      name,
+      address,
     },
-    body: JSON.stringify({
-      messaging_product: "whatsapp",
-      to,
-      type: "location",
-      location: {
-        latitude: coords.lat,
-        longitude: coords.lon,
-        name,
-        address,
-      },
-    }),
   });
 }
