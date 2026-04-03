@@ -3,6 +3,7 @@ import type { DataStore, GasStation, Lubriquemos, TiendaConveniencia, Hotel, Coo
 
 const DATA_DIR = resolve(import.meta.dir, "../../data");
 
+// "Otros Combustibles" is intentionally excluded — it contains free-text notes, not a boolean flag
 const FUEL_MAP: Record<string, string> = {
   "Diésel": "diesel",
   "Plus": "plus",
@@ -27,7 +28,7 @@ const SERVICE_MAP: Record<string, string> = {
 async function readCsv(filename: string): Promise<string[][]> {
   const path = resolve(DATA_DIR, filename);
   const raw = await Bun.file(path).text();
-  const lines = raw.replace(/^\uFEFF/, "").split("\n").filter(l => l.trim());
+  const lines = raw.replace(/^\uFEFF/, "").replace(/\r/g, "").split("\n").filter(l => l.trim());
   return lines.map(l => l.split(";"));
 }
 
