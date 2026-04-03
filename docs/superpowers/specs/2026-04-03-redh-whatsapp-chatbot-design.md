@@ -142,6 +142,13 @@ Encontré 3 estaciones cerca de ti:
 
 Hotels additionally show phone number. Lubriquemos and Tumarket show name, distance, and address only.
 
+After sending results, the bot always appends:
+```
+Responde con 1, 2 o 3 para recibir la ubicación en el mapa. 📌
+```
+
+When the user replies with `1`, `2`, or `3`, the bot sends a WhatsApp **location pin message** (native Meta API location object) for the chosen result. This requires storing the last 3 results in the session.
+
 ---
 
 ## Location Handling
@@ -149,6 +156,7 @@ Hotels additionally show phone number. Lubriquemos and Tumarket show name, dista
 - **WhatsApp location pin:** parsed directly from the Meta webhook payload (`latitude`, `longitude`), saved to session.
 - **Typed address:** sent to Nominatim (`https://nominatim.openstreetmap.org/search`) with `countrycodes=co` to bias results to Colombia. Returns `{lat, lon}`.
 - Session stores one location per user. Sending a new pin or address overwrites the previous one.
+- Session also stores the last 3 search results so the user can request a location pin by replying `1`, `2`, or `3`.
 - Sessions expire after 30 minutes of inactivity.
 
 ---
@@ -164,9 +172,14 @@ Hotels additionally show phone number. Lubriquemos and Tumarket show name, dista
 
 ### Inbound Message Types Handled
 
-- `type: "text"` — natural language query
+- `type: "text"` — natural language query, or `"1"` / `"2"` / `"3"` to select a result
 - `type: "location"` — WhatsApp location pin with `latitude` / `longitude`
 - All other types are silently ignored
+
+### Outbound Message Types Sent
+
+- `type: "text"` — search results list and conversational replies
+- `type: "location"` — native WhatsApp location pin sent when user selects a result (uses Meta `messages` API with `type: "location"` and `latitude`, `longitude`, `name`, `address` fields)
 
 ---
 
