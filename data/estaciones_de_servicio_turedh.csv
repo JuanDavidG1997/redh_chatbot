@@ -1,0 +1,68 @@
+﻿Región;Ciudad;Nombre Estación;Bandera;Dirección;Latitud;Longitud;Diésel;Plus;Premium;Corriente;Extra G-Prix;GNV;Super;Regular;V-Power;Urea;Otros Combustibles;Montallantas;Lubricantes;Lavado;Accesorios;Serviteca
+Bogotá;Bogotá;EDS Biomax Av.7 – Usaquén;Biomax;Av. Carrera 7 # 121 – 09, Bogotá;4.6955;-74.0318;TRUE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;FALSE;TRUE;TRUE
+Bogotá;Bogotá;EDS Texaco Antares;Texaco;Autopista Norte # 222 – 79, Bogotá;4.8285;-74.0339;TRUE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Primax Galerías 53;Primax;Calle 53 # 21 – 14, Bogotá;4.6422;-74.071;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Bogotá;Bogotá;EDS Texaco NQS 41;Texaco;Avenida Carrera 30 # 41 – 25, Bogotá;4.6267;-74.0781;TRUE;TRUE;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;Plus con Techron, Premium con Techron;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Texaco NQS 104;Texaco;Carrera 9 # 103 – 39, Bogotá;4.688;-74.0394;TRUE;FALSE;FALSE;TRUE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;Extra;TRUE;TRUE;FALSE;TRUE;TRUE
+Bogotá;Bogotá;EDS Primax Polo;Primax;Avenida NQS # 80 – 55, Bogotá;4.6672;-74.0824;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Petrobras Abadía;Petrobras;Carrera 7 # 133 – 31, Bogotá;4.7124;-74.0303;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Petrobras El Portal;Petrobras;Calle 163 # 72 – 50, Bogotá;4.748;-74.0836;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Petrobras Calle 45;Petrobras;Calle 45 # 16 – 30, Bogotá;4.6335;-74.0637;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;TRUE
+Bogotá;Bogotá;EDS Primax Av. Quito;Primax;Carrera 30 # 53 – 82, Bogotá;4.6465;-74.0781;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Primax Avenida 15;Primax;Avenida Carrera 15 # 108 – 50, Bogotá;4.6945;-74.0431;FALSE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Primax KL;Primax;Carrera 7 # 84d – 57, Bogotá;4.668;-74.0378;FALSE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;FALSE;FALSE;FALSE
+Bogotá;Bogotá;EDS Primax Aeropuerto Internacional El Dorado;Primax;Avenida Calle 26 # 96j – 60, Bogotá;4.6584;-74.1245;TRUE;FALSE;FALSE;TRUE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;FALSE;TRUE;TRUE
+Bogotá;Bogotá;EDS Texaco Matatigres;Texaco;Avenida carrera 27 #30 – 06 sur, Bogotá;4.5769;-74.1009;TRUE;TRUE;FALSE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Bogotá;Bogotá;EDS Texaco Pepe Sierra;Texaco;Calle 116 # 16 – 45, Bogotá;4.6912;-74.0489;TRUE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Techron Diésel, Premium con Techron, Plus con Techron;FALSE;TRUE;FALSE;FALSE;FALSE
+Bogotá;Bogotá;EDS Shell Santa Sofía 127;Shell;Avenida calle 127 # 20 – 85, Bogotá;4.7065;-74.054;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;TRUE;FALSE;TRUE;FALSE;Diésel V-Power;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Primax Orión;Primax;Calle 167 # 45 – 30, Bogotá;4.7512;-74.0658;TRUE;FALSE;FALSE;TRUE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;FALSE;TRUE;TRUE
+Bogotá;Bogotá;EDS Puma Magra;Puma;Calle 17 # 110 – 54, Bogotá;4.6365;-74.155;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;TRUE;FALSE;FALSE;;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Puma Nueva Veraguas;Puma;Calle 3 # 34a – 82, Bogotá;4.6058;-74.0942;TRUE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;TRUE;FALSE;FALSE;;TRUE;TRUE;FALSE;TRUE;TRUE
+Bogotá;Bogotá;EDS Biomax Santa Sofía Suba;Biomax;Calle 132 # 94f – 52, Bogotá;4.7226;-74.0968;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;FALSE;FALSE;TRUE
+Bogotá;Bogotá;EDS Primax Santa María del Lago;Primax;Avenida Calle 72 # 73a – 15, Bogotá;4.6607;-74.0959;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Bogotá;Bogotá;EDS Primax Av. Suba;Primax;Transversal 60 # 104 – 09, Barrio los Andes, Bogotá;4.6898;-74.087;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;TRUE;TRUE;TRUE
+Bogotá;Bogotá;EDS Primax La Floresta;Primax;Carrera 68 # 94a – 36, Barrios Unidos, Bogotá;4.6818;-74.0838;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;TRUE;TRUE;TRUE
+Cundinamarca;Vía Bogotá–Villavicencio;EDS Primax San Jorge El Encanto;Primax;Km. 13 + 400, vía Bogotá – Villavicencio;4.535;-74.008;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;TRUE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Cáqueza;EDS Texaco El Punto Cáqueza;Texaco;Km 36 vía a Los Llanos Orientales;4.404;-73.95;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;FALSE;FALSE;FALSE
+Cundinamarca;Cáqueza;EDS Primax Cáqueza;Primax;Av. 5 # 4 – 93 Cáqueza, Cundinamarca;4.407;-73.947;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;TRUE;TRUE;FALSE
+Cundinamarca;Tocancipá;EDS Primax Tocancipá;Primax;Km 36 vía Tunja costado occidental, Tocancipá;4.962;-73.912;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Vía Bogotá–Tunja;EDS Primax Leyenda del Dorado;Primax;Km 39 vía Bogotá – Tunja;4.982;-73.895;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;AdBlue;TRUE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Chía / Cota;EDS Terpel San Francisco;Terpel;km 1 Vía Chía – Cota;4.864;-74.059;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;GT 98;TRUE;TRUE;TRUE;TRUE;FALSE
+Cundinamarca;Gachancipá;EDS Primax La Aurora;Primax;km 1 Vía Gachancipá – Tunja;4.987;-73.873;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Chía;EDS Primax El Peaje;Primax;Autopista Norte Kilómetro 18 / Vía a Chía;4.82;-74.04;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Chía;EDS Petrobras El Retorno;Petrobras;Kilómetro 24, Autopista Norte, Chía, Cundinamarca;4.852;-74.044;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;TRUE;;TRUE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Tocancipá;EDS Terpel Variante Tocancipá;Terpel;Km 2 Variante Tocancipá;4.965;-73.915;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;GT98 Extra;FALSE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Villapinzón;EDS Primax Hatoviejo;Primax;Lote El Vergel, Vereda La Merced, Villapinzón, Cundinamarca;5.217;-73.597;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Ricaurte;EDS Primax Peñalisa;Primax;Calle 10 # 15 – 88 Ricaurte, Cundinamarca;4.278;-74.772;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;TRUE;TRUE;FALSE
+Cundinamarca;Madrid;EDS Primax Las Palmas;Primax;Calle 7 # 3 – 60 Este Madrid, Cundinamarca;4.734;-74.263;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;TRUE;TRUE;FALSE
+Cundinamarca;Mosquera;EDS Brío Punto Toledo;Brío;Av. Troncal de Occidente # 30 – 38 E Mosquera;4.706;-74.233;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Extra;TRUE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Bojacá;EDS Petrobras San Alfonso;Petrobras;Km 6 vereda Bobace, vía principal Bojacá, Cundinamarca;4.731;-74.344;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;TRUE;TRUE;FALSE
+Cundinamarca;Granada;EDS Puma Granada;Puma;Vía Girardot – Bogotá Km. 98 + 004, Granada, Cundinamarca;4.518;-74.35;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;TRUE;FALSE;TRUE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;Anapoima;EDS Primax Anapoima;Primax;Cra. 5 #12-10, Anapoima, Cundinamarca;4.551;-74.537;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;TRUE;TRUE;FALSE
+Cundinamarca;Mesitas del Colegio;EDS Primax El Colegio;Primax;Avenida Medina # 3 – 36, Mesitas del Colegio;4.583;-74.443;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Cundinamarca;La Mesa;EDS Primax Puerta del Sol;Primax;Calle 4 # 25 – 117 La Mesa, Cundinamarca;4.635;-74.462;TRUE;FALSE;FALSE;TRUE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;TRUE;TRUE;TRUE
+Cundinamarca;Vía Mesitas del Colegio;EDS Primax Bellavista;Primax;Km. 19 vía Mesitas del Colegio, vereda Vancuver;4.565;-74.46;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Meta;Villavicencio;EDS Primax Oriente;Primax;Km. 5 vía a Puerto López, Villavicencio, Meta;4.143;-73.592;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Meta;Villavicencio;EDS Primax La Estrella;Primax;Carrera 38 # 19 – 55 Barrio Camoa, Villavicencio;4.137;-73.638;FALSE;FALSE;FALSE;TRUE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;TRUE;TRUE;FALSE
+Meta;Villavicencio;EDS Texaco La Grama;Texaco;Carrera 30 No. 43-53, Barrio La Grama, Villavicencio, Meta;4.128;-73.63;TRUE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;TRUE;TRUE;FALSE
+Meta;Villavicencio;EDS Primax La Coralina;Primax;Carrera 32 OE, anillo vial, Villavicencio, Meta;4.142;-73.645;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Meta;Acacías;EDS Primax Los Araguatos;Primax;Carrera 18 # 15 – 23, Acacías, Meta;3.987;-73.758;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Meta;Acacías;EDS Primax Río Acaciítas;Primax;Avenida 23 # 16 C – 130, Mancera, Acacías, Meta;3.99;-73.762;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Meta;Restrepo;EDS Texaco La Bendición;Texaco;Km1 Via Cumaral-Villavicencio;4.19;-73.58;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;TRUE;TRUE;FALSE
+Meta;Restrepo;EDS Texaco Perla del Upín;Texaco;Km2 Via Restrepo-Cumaral;4.21;-73.56;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;TRUE;TRUE;FALSE
+Meta;Restrepo;EDS Primax Cristales;Primax;Carrera 5 # 10 – 42, Barrio La Plazuela, Restrepo, Meta;4.261;-73.569;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;TRUE;TRUE;FALSE
+Meta;Cumaral;EDS Texaco La Victoria;Texaco;500 metros adelante de Cumaral, Vía Villanueva, Meta;4.271;-73.485;TRUE;FALSE;FALSE;TRUE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Meta;Guamal;EDS Primax Guamal;Primax;Diagonal 10 # 2 – 57 Guamal, Meta;3.877;-73.769;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;FALSE;TRUE;FALSE
+Meta;Castilla La Nueva;EDS Primax Oro Negro;Primax;Calle 6 # 14 – 79, Av. Principal, Castilla La Nueva, Meta;3.833;-73.687;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;FALSE;TRUE;FALSE
+Meta;Puerto López;EDS Petrobras La Carolina;Petrobras;Calle 8 # 14 – 17, Barrio Vergel, Puerto López, Meta;4.087;-72.955;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Eje Cafetero;Dos Quebradas, Risaralda;EDS Primax Mirador;Primax;Km. 11 vía La Romelia El Pollo, Dos Quebradas, Risaralda;4.827;-75.708;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Eje Cafetero;Pereira, Risaralda;EDS Primax Los Arrayanes;Primax;Avenida de las Américas 29 – 95, Pereira, Risaralda;4.808;-75.697;FALSE;FALSE;FALSE;TRUE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Eje Cafetero;Calarcá, Quindío;EDS Texaco Patio Bonito;Texaco;Kilómetro 7 vía Calarcá La Paila, Vereda La Española;4.477;-75.667;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;TRUE;Premium Diésel;FALSE;FALSE;FALSE;TRUE;TRUE
+Tolima;Ibagué;EDS Primax Royal;Primax;Transversal 1 sur # 45 – 10, Zona industrial El Papayo, Ibagué;4.423;-75.211;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;TRUE;TRUE;FALSE
+Tolima;Ibagué;EDS Primax Campestre;Primax;Carrera 20 sur # 116 – 67 Ibagué;4.408;-75.235;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;FALSE;TRUE;FALSE
+Tolima;Carmen de Apicalá;EDS Biomax Peña Blanca;Biomax;Calle 1 # 9 – 55, Carmen de Apicalá, Tolima;4.154;-74.728;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;FALSE;TRUE;FALSE
+Valle del Cauca;Yumbo;EDS Petrobras Las Américas;Petrobras;Calle 10 # 19-72, Las Américas, Yumbo, Valle del Cauca;3.585;-76.494;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;FALSE;;FALSE;TRUE;TRUE;TRUE;FALSE
+Valle del Cauca;Tuluá;EDS Primax Terminal Tuluá;Primax;Carrera 20 # 27a – 28, Tuluá, Valle del Cauca;4.085;-76.2;TRUE;FALSE;FALSE;TRUE;FALSE;TRUE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;TRUE;TRUE;TRUE;TRUE;TRUE
+Valle del Cauca;Cali;EDS Primax Av. Sexta;Primax;Avenida 6 Norte 24 A – 25, Barrio Santa Mónica Residencial, Cali;3.466;-76.5225;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;;TRUE;TRUE;TRUE;TRUE;FALSE
+Valle del Cauca;Cali;EDS Primax Las Palmas;Primax;Calle 25 # 10 – 16, Cali, Valle del Cauca;3.442;-76.525;TRUE;FALSE;FALSE;TRUE;TRUE;FALSE;FALSE;FALSE;FALSE;FALSE;Max Pro Diésel;FALSE;TRUE;TRUE;TRUE;FALSE
+Valle del Cauca;Palmira;EDS Petrobras Palmaseca;Petrobras;Glorieta Aeropuerto Alfonso Bonilla Aragón, Palmira, Valle del Cauca;3.543;-76.381;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;TRUE;FALSE;FALSE;FALSE;;TRUE;TRUE;FALSE;TRUE;FALSE

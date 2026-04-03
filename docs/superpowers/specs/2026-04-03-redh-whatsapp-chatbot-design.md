@@ -161,7 +161,7 @@ When the user replies with `1`, `2`, or `3`, the bot sends a WhatsApp **location
 
 ---
 
-## Meta Cloud API Integration
+2## Meta Cloud API Integration
 
 ### Webhook Endpoints
 
