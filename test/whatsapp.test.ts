@@ -1,5 +1,5 @@
 import { describe, it, expect, mock, beforeEach } from "bun:test";
-import { parseInbound } from "../src/whatsapp";
+import { parseInbound, sendText, sendLocation } from "../src/whatsapp";
 
 // Fixture: inbound text message from Meta webhook POST body
 const textPayload = {
@@ -89,5 +89,65 @@ describe("parseInbound", () => {
   it("returns null for status-only payloads", () => {
     const msg = parseInbound(statusPayload);
     expect(msg).toBeNull();
+  });
+});
+
+describe("sendText", () => {
+  let fetchMock: ReturnType<typeof mock>;
+  let capturedBody: unknown;
+
+  beforeEach(() => {
+    fetchMock = mock(async (_url: string, init?: RequestInit) => {
+      capturedBody = JSON.parse(init?.body as string);
+      return new Response("{}", { status: 200 });
+    });
+    globalThis.fetch = fetchMock as typeof fetch;
+  });
+
+  it("sends correct Meta API payload for text message", async () => {
+    await sendText("573001234567", "Hola!", "PHONE_ID", "TOKEN");
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(capturedBody).toMatchObject({
+      messaging_product: "whatsapp",
+      to: "573001234567",
+      type: "text",
+      text: { body: "Hola!" },
+    });
+  });
+});
+
+describe("sendLocation", () => {
+  let fetchMock: ReturnType<typeof mock>;
+  let capturedBody: unknown;
+
+  beforeEach(() => {
+    fetchMock = mock(async (_url: string, init?: RequestInit) => {
+      capturedBody = JSON.parse(init?.body as string);
+      return new Response("{}", { status: 200 });
+    });
+    globalThis.fetch = fetchMock as typeof fetch;
+  });
+
+  it("sends correct Meta API payload for location pin", async () => {
+    await sendLocation(
+      "573001234567",
+      { lat: 4.711, lon: -74.072 },
+      "EDS Texaco",
+      "Calle 80 # 68-30",
+      "PHONE_ID",
+      "TOKEN"
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(capturedBody).toMatchObject({
+      messaging_product: "whatsapp",
+      to: "573001234567",
+      type: "location",
+      location: {
+        latitude: 4.711,
+        longitude: -74.072,
+        name: "EDS Texaco",
+        address: "Calle 80 # 68-30",
+      },
+    });
   });
 });
