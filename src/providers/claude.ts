@@ -19,8 +19,12 @@ export async function extractIntent(
   const textBlock = response.content.find(b => b.type === "text");
   const raw = textBlock?.type === "text" ? textBlock.text.trim() : "";
 
+  // Strip markdown code fences if the model adds them despite the prompt instruction
+  const json = raw.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "").trim();
+  if (process.env.DEBUG_NLU) console.error("[NLU raw]", JSON.stringify(raw));
+
   try {
-    const parsed = JSON.parse(raw) as Intent;
+    const parsed = JSON.parse(json) as Intent;
     return {
       entity: parsed.entity ?? "unknown",
       fuelFilters: parsed.fuelFilters ?? [],
